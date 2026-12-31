@@ -1,3 +1,7 @@
+## ⚠ Requirement: port forwarding
+
+**The server host must forward UDP port 2470** (or the port set in `[Relay] Port` in the config) to the machine running the Valheim server. SwiftVoiceChat's voice relay runs inside the server process on that port. **Without the forward, voice chat only works on your local network (LAN)** — players connecting over the internet will not be able to reach the voice relay.
+
 # SwiftVoiceChat
 
 **Proximity voice chat for Valheim, built for low latency.**
