@@ -11,7 +11,7 @@ Talk to the players around you — voices are positional, fade with distance, an
 ### Why SwiftVoiceChat
 
 - **Low latency first.** A lightweight UDP relay built into the server process and 20 ms voice frames keep the delay between speaking and being heard as small as possible. What you say lands while it still matters.
-- **Speaker display.** An on-screen list shows who you are hearing right now, with their distance — no more guessing who just talked. The bar under each name is a live voice gauge: it moves with the speaker's voice, and distance caps how high it can go, so a distant speaker's gauge peaks lower than a close one's.
+- **Speaker display.** An on-screen list shows who you are hearing right now, with their distance — no more guessing who just talked. The bar under each name is a live voice gauge: it moves with the speaker's voice, and distance caps how high it can go, so a distant speaker's gauge peaks lower than a close one's. Both the speaker list and the speaking icon shown above a talking player's head can be dragged to wherever you want them: open the settings panel (F8) and drag the previews — the positions are saved.
 - **Server-wide announce.** One key talks to everyone on the server, across any distance — for warnings, gatherings, and boss calls.
 - **Per-player volume.** Everyone's mic is different — set each player's volume individually. Turn up the quiet one, turn down the loud one, without touching anyone else.
 - **Real noise cancellation.** RNNoise-based suppression strips out fans, keyboard clatter, and room noise before your voice ever leaves your PC — and an adjustable noise gate cuts the mic cleanly between phrases, so silence is actually silent.
@@ -25,6 +25,7 @@ Talk to the players around you — voices are positional, fade with distance, an
 - Push-to-talk, toggle, and announce modes (all keys rebindable)
 - Per-player volume and mute, plus a mono receive mode
 - Independent microphone and playback device selection
+- Draggable speaker list and overhead speaking icon (position them from the F8 panel)
 - In-game settings panel — no config-file editing needed for the basics
 - Configurable relay port (default UDP 2470) for server admins
 - The same single DLL works as client and server plugin
